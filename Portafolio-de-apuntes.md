@@ -74,7 +74,7 @@ Es una categoría de computadora diseñada y configurada específicamente para r
 
 Un servidor es una computadora o sistema informático dedicado que proporciona servicios, recursos o datos a otras computadoras, conocidas como "clientes", a través de una red 
 
-## 
+   ## Muestra de la raspberry pi, sniffercat, huntercat
 Se mostro en clases*
 
    ## Definicion de lo que es una computadora 
