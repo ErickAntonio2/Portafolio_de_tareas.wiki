@@ -87,6 +87,9 @@ Función: Un CI NOT (compuerta NOT) toma una señal de entrada y produce una se�
 Símbolo: El símbolo para una compuerta NOT suele ser un triángulo con una única entrada en la parte izquierda y una única salida en la parte derecha del triángulo.
 Ejemplo: Si se tiene una compuerta NOT con una entrada A, la salida será "1" si A es "0", y la salida será "0" si A es "1".
 
+![Picsart_23-08-30_10-57-09-537](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/81cbc157-6a5a-4264-b7a3-f89532969978)
+![Picsart_23-08-30_10-56-59-043](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/50922142-aeb4-4a83-bb93-ce966889b347)
+
 
 
 
