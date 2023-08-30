@@ -8,15 +8,7 @@ Sesion 4:
 - Lenguajes de programacion compilados e interpretado
 
 
-Crear un crear un script en python que convierta de decimal a binario.
-
-1- Obtener el # del decimal 
-2- Dividir / 2
--Cociente 
--Residuo
-3- Hasta que cociente = 1
-4- Invertir el resultado
-5- Imprimir
+   # Crear un crear un script en python que convierta de decimal a binario.
 
 Script
 
