@@ -1,10 +1,10 @@
 Sesion 3:
 
-**- Sistema numerico binario **
-**- Sistema numerico decimal **
-**- Conversion binario decimal **
-**- Conversion decimal a binario **
-**- ¿Qué es una palabra en el CPU?**
+- Sistema numerico binario 
+- Sistema numerico decimal 
+- Conversion binario decimal 
+- Conversion decimal a binario 
+- ¿Qué es una palabra en el CPU?
 
 
 
