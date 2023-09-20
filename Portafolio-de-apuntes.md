@@ -111,33 +111,32 @@ Una computadora es una máquina electrónica capaz de procesar información y re
 
 # Sesion 3:
 
-- Sistema numerico binario 
-- Sistema numerico decimal 
-- Conversion binario decimal 
-- Conversion decimal a binario 
-- ¿Qué es una palabra en el CPU?
+* Sistema numerico binario 
+* Sistema numerico decimal 
+* Conversion binario decimal 
+* Conversion decimal a binario 
+* ¿Qué es una palabra en el CPU?
 
 
 
-   ## Sistema numerico binario 
+* Sistema numerico binario 
 
 El sistema binario es un sistema de numeración con solo dos dígitos, 0 y 1, se utiliza en electrónica y computación para representar datos en formato de encendido/apagado o verdadero/falso, cada posición en un número binario representa una potencia de 2.
 
-   ## Sistema numerico decimal 
+* Sistema numerico decimal 
 
 El sistema decimal es el sistema de numeración que usamos en la vida cotidiana, se compone de diez dígitos: 0 al 9, cada posición en un número decimal representa una potencia de 10
 
-   ## Conversion binario decimal 
+* Conversion binario decimal 
 
 
 La conversión de binario a decimal implica tomar un número binario (compuesto por 0 y 1) y convertirlo a su equivalente en el sistema decimal (compuesto por 0 al 9), para hacerlo, se multiplica cada dígito binario por una potencia de 2 y se suma el resultado de todas las multiplicaciones para obtener el valor decimal correspondiente.
 
-
-   ## Conversión decimal a binario 
+* Conversión decimal a binario 
 
 División Sucesiva por 2, repetición, ordenar los Residuos, ceros a la Izquierda
 
-   ## ¿Qué es una palabra en el CPU?
+* ¿Qué es una palabra en el CPU?
 
 Es el tamaño de datos que puede procesar en una única operación, y su tamaño es un aspecto clave en el diseño y rendimiento de la CPU.
 
@@ -451,22 +450,22 @@ Diagrama
 Circuito en el Proton Board
 Entrega 06/09/2023
 
-Sesión 8 - 
+Sesión 8 
 
 * Repaso general de la tarea de la anterior clase
 * Lectura de los flyers de Github
 * El componente 7485 permite introducir 4 dígitos
 * Tarea para la próxima clase: Sumador de 4 bits (dígitos) en el Proton Board, con compuertas lógicas básicas.
 
-# Sesión 9 - Lunes 11 de Septiembre del 2023:
+# Sesión 9 
 * Se realizo un Kahoot con fines de hacer una evaluación al grupo
 * Recordatorio de las tareas a entregar antes del 13/09/2023
 
-# Sesión 10 - Miércoles 13 de Septiembre del 2023:
+# Sesión 10
 * No hubo clase debido a que se enfermo el profesor Ismael
 
-# Sesión 11 - Lunes 18 de Septiembre del 2023:
+# Sesión 11 
 * En clase, el profesor trajo 2 protoboards físicas para trabajar en grupo, se observaron y ambos LEDS prendieron.
 
-# Sesión 12 - Miércoles 20 de Septiembre del 2023:
+# Sesión 12 
 * Se presento el examen del parcial en Kahoot que se había echo en la sesión 9
