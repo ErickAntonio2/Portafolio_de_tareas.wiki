@@ -60,7 +60,7 @@ Workstation: La estación de trabajo (o workstation en ingles) es una computador
 * Definicion de lo que es una computadora (Degines una computadora en tus propias palabras o lo que hayas entendido)
 
  
-   # Partes de una computadora 
+* Partes de una computadora 
 
 * Hardware:
 
@@ -94,18 +94,18 @@ Puertos de Conexión: Interfaces físicas (como USB, HDMI, Ethernet) que permite
 Dispositivos de Almacenamiento Externo: Incluyen unidades flash USB, discos duros externos y tarjetas de memoria utilizados para almacenar datos fuera de la computadora.
 
 
-   ## Concepto de workstation 
+* Concepto de workstation 
 
 Es una categoría de computadora diseñada y configurada específicamente para realizar tareas de alto rendimiento y aplicaciones especializadas que requieren un poder de procesamiento significativo y una capacidad gráfica avanzada
 
-   ## Concepto de servidor
+* Concepto de servidor
 
 Un servidor es una computadora o sistema informático dedicado que proporciona servicios, recursos o datos a otras computadoras, conocidas como "clientes", a través de una red 
 
-   ## Muestra de la raspberry pi, sniffercat, huntercat
+* Muestra de la raspberry pi, sniffercat, huntercat
 Se mostro en clases*
 
-   ## Definicion de lo que es una computadora 
+* Definicion de lo que es una computadora 
 
 Una computadora es una máquina electrónica capaz de procesar información y realizar una amplia variedad de tareas mediante la ejecución de programas y algoritmos, funciona mediante la entrada de datos, que pueden ser instrucciones o información, procesa estos datos de acuerdo con las reglas y directrices predefinidas (software), y produce resultados en forma de datos de salida o acciones.
 
