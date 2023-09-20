@@ -367,22 +367,22 @@ Circuitos
 
 * Tablas de Leyes Fundamentales (AND, OR Y NOT)
 
-OR
---
+* OR
+
 A + 0 = A
 A + 1 = 1
 A + A = A
 A + Ā = A
 
-AND
---
+* AND
+
 A · 0 = 0
 A · 1 = A
 A · A = A
 A · Ā = 0
 
-NOT
---
+* NOT
+
 Ā = A
 
 * Tarea: Investigar cual es el circuito integrado de los operadores AND, OR y NOT:
