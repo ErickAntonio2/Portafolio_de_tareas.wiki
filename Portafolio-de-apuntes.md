@@ -347,24 +347,25 @@ https://micro.recursospython.com/recursos/como-terminar-un-programa.html
 
 # Sesión 6
 
-ímbolos de OR, AND y NOT
--AND: A ^ B
+Símbolos de OR, AND y NOT
+* AND: A ^ B
 
--OR: A v B
+* OR: A v B
 
--NOT: ~A
+* NOT: ~A
 
-Concepto de Compuertas Lógicas:
+* Concepto de Compuertas Lógicas:
+
 Compuertas Lógicas: Son circuitos electrónicos diseñados para obtener resultados booleanos (0,1) los cuales se obtienen de operaciones lógicas binarias (suma, multiplicación). Dichas compuertas son AND, OR, NOT, NAND, NOR, XOR y XNOR.
 
-Tres propiedades de Algebra de Boole:
+* Tres propiedades de Algebra de Boole:
 Conmutativa: A + B = B + A y A · B = B · A
 Asociativas: (A · B) · C = A · ( B · C)
 Distributivas: A · (B + C) = (A · B) + (A · C) y A + (B · C) = (A + B) · (A + C)
 Circuitos
 -AND -OR -NOT
 
-Tablas de Leyes Fundamentales (AND, OR Y NOT)
+* Tablas de Leyes Fundamentales (AND, OR Y NOT)
 
 OR
 --
@@ -384,12 +385,12 @@ NOT
 --
 Ā = A
 
-Tarea: Investigar cual es el circuito integrado de los operadores AND, OR y NOT:
+* Tarea: Investigar cual es el circuito integrado de los operadores AND, OR y NOT:
 Operador AND: Cuenta con una puerta que tiene dos entradas y una salida, que es el resultado de la operación AND.
 
-Operador OR: Al igual que en el caso del AND, cada puerta tiene dos entradas y una salida que representa el resultado de la operación OR.
+* Operador OR: Al igual que en el caso del AND, cada puerta tiene dos entradas y una salida que representa el resultado de la operación OR.
 
-Operador NOT: Cuenta con una puerta que tiene una sola entrada y una salida que es la inversión de la entrada.
+* Operador NOT: Cuenta con una puerta que tiene una sola entrada y una salida que es la inversión de la entrada.
  
    # Sesión 7
 
@@ -409,9 +410,9 @@ A | B | C | A + B | (A+B)C | AB | ABC | S
 1 | 1 | 0 | 1 | 0 | 1 | 0 | 0
 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
 
-Se realizo el circuito completo de la expresión (A + B)C + (ABC), apunte en la libreta.
+* Se realizo el circuito completo de la expresión (A + B)C + (ABC), apunte en la libreta.
 
-Se desarrollo la tabla de verdad de la expresión A+B+CD (cuenta con línea recta arriba, de igual manera la S de la tabla) :
+* Se desarrollo la tabla de verdad de la expresión A+B+CD (cuenta con línea recta arriba, de igual manera la S de la tabla) :
 
 <html>
 <body>
