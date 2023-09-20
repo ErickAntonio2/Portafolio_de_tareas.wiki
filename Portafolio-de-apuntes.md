@@ -220,15 +220,15 @@ Invertir (el resultado)
 
 Imprimir
 
-Diagrama de Flujo (Dibujo completo en la libreta)
+* Diagrama de Flujo (Dibujo completo en la libreta)
 
-Estructuras de control de flujo (ambas son condiciones):
+* Estructuras de control de flujo (ambas son condiciones):
 
 -for
 
 -while
 
-Python es la identación.
+* Python es la identación.
 
 Código hecho en clase:
 
@@ -244,13 +244,13 @@ resultado = resultado + str(cociente)
 resultado = resultado[::-1]
 print(resultado)
 
-   ## Operadores logicos
+* Operadores logicos
 
 En lógica, una conectiva lógica, o también conectiva es un símbolo o palabra que se utiliza para conectar dos fórmulas bien formadas o sentencias, de modo que el valor de verdad de la fórmula compuesta depende del valor de verdad de las fórmulas componentes. 
 
 NOT - AND - OR
 
-   ## Tabla de verdad 
+* Tabla de verdad 
 
 V V = V
 V F = F
@@ -258,13 +258,13 @@ F V = V
 F F = V
 
 
-**NOT**
+* NOT
 
 Q - Q
 0 - 1
 1 - 0
 
-**AND**
+* AND
 
 P - q - p ^ q
 1 - 1 - 1
@@ -272,7 +272,7 @@ P - q - p ^ q
 0 - 1 - 0
 0 - 0 - 0
 
-**OR** 
+* OR
 
 A - B - X
 0 - 0 - 0
@@ -280,9 +280,9 @@ A - B - X
 1 - 0 - 1
 1 - 1 - 1
 
-   ## Leyes Conmutativa, Asociativa y Distributiva
+* Leyes Conmutativa, Asociativa y Distributiva
 
-**Ley Conmutativa:**
+* Ley Conmutativa:
 
 La ley conmutativa se aplica a las operaciones de suma y multiplicación y establece que el orden de los números no afecta el resultado
 
@@ -291,7 +291,7 @@ a+b=b+a
 Para la multiplicación:
 a⋅b=b⋅a
 
-**Ley Asociativa:**
+* Ley Asociativa:
 
 La ley asociativa también se aplica a las operaciones de suma y multiplicación y establece que puedes agrupar los números de cualquier manera y aún así obtener el mismo resultado.
 
@@ -308,14 +308,15 @@ a⋅(b+c)=(a⋅b)+(a⋅c)
 Para la multiplicación y resta: 
 a⋅(b−c)=(a⋅b)−(a⋅c)
 
-- Diagrama de circuito integrado de AND, OR, NOT
+* Diagrama de circuito integrado de AND, OR, NOT
 
-Circuito Integrado AND (CI AND):
+* Circuito Integrado AND (CI AND):
 
 Función: Un CI AND (compuerta AND) toma dos o más señales de entrada y produce una señal de salida que es "1" (o alta) si y solo si todas las señales de entrada son "1" (o altas).
 Símbolo: El símbolo para una compuerta AND suele ser un triángulo con una entrada en la parte izquierda y dos o más entradas en la parte derecha, y una única salida en la parte inferior del triángulo.
 Ejemplo: Si se tiene una compuerta AND de dos entradas con las entradas A y B, la salida será "1" solo si ambas A y B son "1"; en caso contrario, la salida será "0".
-Circuito Integrado OR (CI OR):
+
+* Circuito Integrado OR (CI OR):
 
 Función: Un CI OR (compuerta OR) toma dos o más señales de entrada y produce una señal de salida que es "1" (o alta) si al menos una de las señales de entrada es "1".
 Símbolo: El símbolo para una compuerta OR suele ser un óvalo con una entrada en la parte izquierda y dos o más entradas en la parte derecha, y una única salida en la parte inferior del óvalo.
