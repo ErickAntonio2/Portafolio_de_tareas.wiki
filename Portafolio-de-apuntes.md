@@ -1,29 +1,29 @@
 # Sesion 1:
 
-- Presentacion de la materia
-- Rubrica
-- Dinamica de clase
+* Presentacion de la materia
+* Rubrica
+* Dinamica de clase
 
-Explicación: 
+* Explicación: 
 
 El primer día de clase, el profesor se presentó y brindó una introducción completa a su materia, explicó detalladamente la estructura del curso, incluyendo la forma en que se llevarían a cabo las clases, en particular, destacó el uso de dos herramientas importantes: Discord y la plataforma GitHub. Estas serían las principales vías de comunicación y entrega de trabajos, proyectos y materiales de clase a lo largo del semestre. Además, proporcionó información sobre cómo se organizarían las evaluaciones y cualquier otra dinámica relevante para el desarrollo del curso.
 
 
 # Sesion 2:
 
-- Hardware y software 
+* Hardware y software 
 
-- Conceptos
+* Conceptos
 
-Hardware:
+* Hardware:
 
 El hardware se refiere a los componentes físicos y tangibles de una computadora o dispositivo electrónico, estos componentes incluyen la unidad central de procesamiento (CPU), la memoria RAM, el disco duro, la tarjeta madre, la pantalla, el teclado, el ratón y cualquier otro dispositivo físico que forma parte de la estructura física de un sistema informático, el hardware es responsable de ejecutar tareas y procesar datos, y su funcionamiento está determinado por la interacción de sus componentes físicos.
 
-Software:
+* Software:
 
 El software es un conjunto de programas, aplicaciones y datos que proporcionan instrucciones a la computadora o dispositivo electrónico para que realice tareas específicas.
 
-- Partes de una computadora
+* Partes de una computadora
 
 Esta compuesta por:
 
@@ -55,14 +55,14 @@ Concepto de Workstation.
 Workstation: La estación de trabajo (o workstation en ingles) es una computadora con excelentes componentes, la cual es utilizada para trabajos como de diseño grafico o diseño 3D, que requieren programas con exigencia de mucha CPU y RAM.
 
 
-- Concepto de servidor (Agregas la definicion de servidor)
-- Muestra de la raspberry pi, sniffercat, huntercat
-- Definicion de lo que es una computadora (Degines una computadora en tus propias palabras o lo que hayas entendido)
+* Concepto de servidor (Agregas la definicion de servidor)
+* Muestra de la raspberry pi, sniffercat, huntercat
+* Definicion de lo que es una computadora (Degines una computadora en tus propias palabras o lo que hayas entendido)
 
  
    # Partes de una computadora 
 
-**Hardware**:
+* Hardware:
 
 CPU (Unidad Central de Procesamiento): El cerebro de la computadora que ejecuta instrucciones y realiza cálculos.
 Memoria RAM (Memoria de Acceso Aleatorio): Almacena temporalmente datos y programas en uso.
@@ -71,12 +71,12 @@ Tarjeta Madre (Placa Base): Conecta todos los componentes de hardware y permite 
 GPU (Unidad de Procesamiento de Gráficos): Procesa gráficos y es esencial para la visualización en pantalla.
 
 
-**Software**:
+* Software:
 
 Sistema Operativo: Controla y administra el hardware, permitiendo que los programas se ejecuten. Ejemplos: Windows, macOS, Linux.
 Software de Aplicación: Programas específicos para realizar tareas, como navegadores web, procesadores de texto, software de diseño gráfico, etc.
 
-**Periféricos**:
+* Periféricos:
 
 Teclado: Permite la entrada de datos y comandos mediante la pulsación de teclas.
 Ratón o Mouse: Dispositivo de entrada que permite el control del cursor en la pantalla.
@@ -86,7 +86,7 @@ Altavoces y Auriculares: Proporcionan salida de audio para sonido y música.
 Unidad de CD/DVD: Lee o escribe discos ópticos, como CD y DVD.
 
 
-**Entrada y Salida**:
+* Entrada y Salida:
 
 Dispositivos de Entrada: Incluyen teclados, ratones, cámaras web y micrófonos que ingresan datos o señales a la computadora.
 Dispositivos de Salida: Incluyen monitores, impresoras y altavoces que presentan información o producen resultados.
