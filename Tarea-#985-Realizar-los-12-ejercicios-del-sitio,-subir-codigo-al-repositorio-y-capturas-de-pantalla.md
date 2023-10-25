@@ -1,6 +1,27 @@
 # Tarea #985 Realizar los 12 ejercicios del sitio , subir codigo al repositorio y capturas de pantalla
 
+## LINK DE WORD:
+
+https://docs.google.com/document/d/1DzG2bBwHJw1DDz_j7TPflWfnEnCFk7GNohosYFP3cOg/edit?usp=sharing
+
+## Ejercicio 1
+
 ![image](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/b85eb2a0-30ca-4987-90e1-97f8d7529f69)
+
+MOV 022 @80 000
+MOV 030 @C0 000
+PIX @80 001 000
+ADD @80 *C0 @80
+ADD @81 001 @81
+JGR 00B @81 -0C
+MOV 000 @81 000
+ADD @C0 001 @C0
+JMP @08 000 000
+000 000 000 000
+000 000 000 000
+000 000 000 000
+001 010 -01 -10
+
 
 ## Ejercicio 2
 
