@@ -1,4 +1,7 @@
-FIGURA BALLENA
+# FIGURA BALLENA
+
+![image](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/49e73ca8-de07-463f-8863-9efd07583630)
+
 
 # CODIGO: 
 
