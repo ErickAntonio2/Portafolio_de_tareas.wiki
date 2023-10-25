@@ -1,6 +1,15 @@
 # Tarea #983 Realizar un programa en que simule el juego de la viborita o tetris
+
+PRUEBA 1
+
 ![image](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/6e526581-f5bb-4007-b7d2-8f26f752493b)
+
+PRUEBA 2
+
 ![image](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/3bae793c-d2e9-4e44-8e6b-2adb9f400518)
+
+PRUEBA 3
+
 ![image](https://github.com/ErickAntonio2/Portafolio_de_tareas/assets/142247479/63ed80ab-2d42-426d-b183-733ed1a52892)
 
 PIX @F8 00B 000
@@ -70,4 +79,8 @@ JMP @18 000 000
 
 Archivo word:
 
+https://docs.google.com/document/d/1hlsL1b9AnTbdOdaJWj8zYvMWaehVSsA4lza2kJLRlEQ/edit?usp=sharing
+
 Link de la viborita: 
+
+http://box-256.com/?level=sPAPAPAPAPAPAPAPAPAPAPAPAPAFCA8A8AgLDwA
