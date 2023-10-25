@@ -1,4 +1,4 @@
-## Tarea #983 Realizar un programa en que simule el juego de la viborita o tetris
+# Tarea #983 Realizar un programa en que simule el juego de la viborita o tetris
 
 PIX @F8 00B 000
 ADD *E8 @F8 @F8
@@ -64,3 +64,7 @@ JMP @18 000 000
 000 000 000 000
 000 0FC 000 000
 000 000 000 000
+
+Archivo word:
+
+Link de la viborita: 
