@@ -21,18 +21,18 @@ High Level Lenguage: C, C++, Java, Python etc.
 Nos pusimos de acuerdo para hacer el proyecto y verificamos precios 
 Equipo
 
-Pérez Barahona Pedro Luis
-Martínez Méndez Aram Eliacid de Jesús
-Hau Puc Erick Antonio
-Alejandro Sales Mendoza
-Hernandez Chavarría Jesús Emiliano
-Nahuat Ceme Jesus Rafael
-Colorado Salazar Bryan Yahir
-Nahuat Palomera Jorge Luis
-Javier Adrian Onofre Chable
-Vicente Alamilla Andres
-Angel Alberto Salvador Carrion
-Romero Campo Javier Isaac
+* Pérez Barahona Pedro Luis
+* Martínez Méndez Aram Eliacid de Jesús
+* Hau Puc Erick Antonio
+* Alejandro Sales Mendoza
+* Hernandez Chavarría Jesús Emiliano
+* Nahuat Ceme Jesus Rafael
+* Colorado Salazar Bryan Yahir
+* Nahuat Palomera Jorge Luis
+* Javier Adrian Onofre Chable
+* Vicente Alamilla Andres
+* Angel Alberto Salvador Carrion
+* Romero Campo Javier Isaac
 
 ## Sesión 16
 
