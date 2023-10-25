@@ -1,7 +1,5 @@
 FIGURA BALLENA
 
-![](https://drive.google.com/file/d/110jHB5Hm7pac8MGhIjaQhUJaGc0j30hy/view?usp=drive_link)
-
 # CODIGO: 
 
 PIX 071 00C 000
