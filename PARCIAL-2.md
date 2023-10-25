@@ -1,4 +1,4 @@
-FIGURA 2 - 
+## Ejercicio 2
 
 PIX @9C 002 000
 ADD *88 @9C @9C
@@ -65,7 +65,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Código 3
+## Ejercicio 3
 
 PIX @8C @8D 000
 ADD 001 @8C @8C
@@ -132,7 +132,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 4
+## Ejercicio 4
 
 PIX @8C @8D 000
 ADD 001 @8C @8C
@@ -199,7 +199,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 5
+## Ejercicio 5
 
 PIX @8C @8D 000
 ADD 001 @8C @8C
@@ -266,7 +266,7 @@ JMP @3C 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 6
+## Ejercicio 6
 
 
 PIX @8C @8D 000
@@ -334,7 +334,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 7
+## Ejercicio 7
 
 PIX @8C *BC 000
 ADD 00F @8C @8C
@@ -401,7 +401,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 8
+## Ejercicio 8
 
 PIX @8C @34 000
 ADD 001 @8C @8C
@@ -468,7 +468,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 9
+## Ejercicio 9
 
 PIX @8C 008 000
 ADD *F0 @8C @8C
@@ -535,7 +535,7 @@ JMP @00 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 10
+## Ejercicio 10
 
 PIX @F0 001 000
 ADD 010 @F0 @F0
@@ -602,7 +602,7 @@ PIX 0ED 00C 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 11
+## Ejercicio 11
 
 PIX @F0 00A 000
 ADD 001 @F0 @F0
@@ -669,7 +669,7 @@ JMP @98 000 000
 000 000 000 000
 000 000 000 000
 
-Ejercicio 12
+## Ejercicio 12
 
 MOV *DD @F8 000
 PIX @F8 *AE 000
